@@ -25,4 +25,4 @@ jobs:
           push: true
           tags: |
             ghcr.io/eugenepentland/selka-serverless:latest
-            ghcr.io/eugenepentland/selka-serverless:v3
+            ghcr.io/eugenepentland/selka-serverless:v4
